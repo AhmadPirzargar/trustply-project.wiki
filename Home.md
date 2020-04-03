@@ -13,3 +13,6 @@ Welcome to the trustply-project wiki! Since this is my first project based Nodej
 * **Req#9**: debug and add responsiveness
 
 My estimate for the project was 12 hours, but the implementation was done in 19 hours. Of course, the estimates I make are usually less than the implementation time and require more time
+
+Due to time constraints, notifications implemented poll-based But it was better to use push-based methods such as firebase or web push notification.
+
