@@ -16,3 +16,6 @@ My estimate for the project was 12 hours, but the implementation was done in 19 
 
 Due to time constraints, notifications implemented poll-based But it was better to use push-based methods such as firebase or web push notification.
 
+**not implemented features** 
+* 1-in send notification only search based userId
+* 2-not retrive social link info
